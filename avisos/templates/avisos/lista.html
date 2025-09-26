@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Avisos Vigentes</title>
+</head>
+<body>
+    <h1>Avisos Vigentes</h1>
+    <ul>
+        {% for aviso in avisos %}
+            <li>
+                <strong>{{ aviso.fecha_inicio }} - {{ aviso.fecha_fin }}</strong><br>
+                {{ aviso.aviso }}
+            </li>
+        {% empty %}
+            <li>No hay avisos vigentes.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
